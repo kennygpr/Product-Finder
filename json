@@ -1,0 +1,12 @@
+[
+  {
+    "id": "my-first-watch",
+    "name": "Example Product",
+    "url": "https://example.com/rss-feed",
+    "max_price": 450.0,
+    "area_terms": ["puerto rico", "aguada", "aguadilla", "mayaguez", "00602"],
+    "require_keywords": [],
+    "exclude_keywords": ["case", "cable", "broken", "parts only"],
+    "cooldown_hours": 24
+  }
+]
